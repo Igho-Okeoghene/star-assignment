@@ -16,7 +16,7 @@ function StarRating({ rating }) {
     If the rating is 4, we need 4 copies.
   */
 
-    const ImageRender = ()=>{
+    const StarRender = ()=>{
       return range(rating).map(item =>{
         return (
         <img
@@ -29,7 +29,7 @@ function StarRating({ rating }) {
      }
     
       return (<div className="star-wrapper">
-        <ImageRender/>
+        <StarRender/>
       </div>
       )
     }
